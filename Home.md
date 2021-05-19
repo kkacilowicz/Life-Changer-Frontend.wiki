@@ -7,7 +7,7 @@ Life Changer jest to aplikacja, która pomaga być bardziej efektywnym i tym sam
 
 Logowanie do aplikacji następuje przez konto Google.
 ***
-**UWAGA: ** Do korzystania z aplikacji wymagane jest posiadanie konta Google oraz zezwolenie aplikacji na dostęp do kalendarza. 
+**UWAGA:** Do korzystania z aplikacji wymagane jest posiadanie konta Google oraz zezwolenie aplikacji na dostęp do kalendarza. 
 ***
 Użytkownik uruchamiając aplikację wybiera jaką dziedzinę życia chce ulepszyć : miłość, sport i zdrowie czy kulturę i rozrywkę. Musi być wybrana co najmniej jedna dziedzina. Użytkownik w trakcie korzystania z aplikacji może zmienić wybrane preferencje. Następnie z wykorzystaniem kalendarza Google aplikacja planuje w kalendarzu spersonalizowane aktywności użytkownika. Dodane wydarzenia są widoczne w kalendarzu Google także na urządzeniach mobilnych. Powiadomienia o nowych wydarzeniach przez kalendarz są wyświetlane zgodnie z ustawieniami powiadomień konta Google. 
 
