@@ -25,7 +25,7 @@ W wyborze preferencji należy wybrać którą z dziedzin życia chce się ulepsz
 ### Wybór kalendarza
 Po dokonaniu wyboru preferencji następuje przeniesienie do panelu wyboru kalendarza Google. 
 ***
-**UWAGA:** Aplikacja nie obsługuje kalendarza o nazwie Urodziny oraz Święta w Polsce oraz kalendarzy, które są kalendarzami udostępnionymi użytkownikowi. Swoje kalendarze można sprawdzić na stronie : [Google Calendar](https://www.google.pl/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwiGmYWYydXwAhVBx4sKHTlTCFoQFjAAegQIBBAD&url=https%3A%2F%2Fwww.google.com%2Fcalendar%2Frender%3Fpli%3D1&usg=AOvVaw1EpkjFc28tpW5daTMhsFIM) . Wybór kalendarza jest wymagany do poprawnego działania aplikacji. Wyboru kalendarza można też dokonać w zakładce _Edit preferences_. 
+**UWAGA:** Aplikacja nie obsługuje kalendarzy, które są kalendarzami udostępnionymi użytkownikowi. Swoje kalendarze można sprawdzić na stronie : [Google Calendar](https://www.google.pl/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwiGmYWYydXwAhVBx4sKHTlTCFoQFjAAegQIBBAD&url=https%3A%2F%2Fwww.google.com%2Fcalendar%2Frender%3Fpli%3D1&usg=AOvVaw1EpkjFc28tpW5daTMhsFIM) . Wybór kalendarza jest wymagany do poprawnego działania aplikacji. Wyboru kalendarza można też dokonać w zakładce _Edit preferences_. 
 
 ***
 ### Strona domowa
@@ -45,7 +45,7 @@ W celu dodania nowej dziedziny należy nacisnąć przycisk _Add area of life_( o
 
 W celu zmiany wybranego kalendarza należy nacisnąć przycisk _Choose another calendar for event_. Nastąpi przekierowanie do listy możliwych do wyboru kalendarzy. Aby wybrać kalendarz należy nacisnąć na jeden z dostępnych kalendarzy. Poprawne wybranie kalendarza spowoduje przekierowanie do strony domowej. 
 ***
-**UWAGA:** Aplikacja nie obsługuje kalendarza o nazwie Urodziny oraz Święta w Polsce oraz kalendarzy, które są kalendarzami udostępnionymi użytkownikowi. Swoje kalendarze można sprawdzić na stronie : [Google Calendar](https://www.google.pl/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwiGmYWYydXwAhVBx4sKHTlTCFoQFjAAegQIBBAD&url=https%3A%2F%2Fwww.google.com%2Fcalendar%2Frender%3Fpli%3D1&usg=AOvVaw1EpkjFc28tpW5daTMhsFIM) .
+**UWAGA:** Aplikacja nie obsługuje kalendarzy, które są kalendarzami udostępnionymi użytkownikowi. Swoje kalendarze można sprawdzić na stronie : [Google Calendar](https://www.google.pl/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwiGmYWYydXwAhVBx4sKHTlTCFoQFjAAegQIBBAD&url=https%3A%2F%2Fwww.google.com%2Fcalendar%2Frender%3Fpli%3D1&usg=AOvVaw1EpkjFc28tpW5daTMhsFIM) .
 ***
 ## Wylogowywanie
 W celu wylogowania należy nacisnąć przycisk _Logout_ w pasku nawigacyjnym. Nastąpi wylogowanie i przeniesienie na stronę z komunikatem o poprawnym wylogowaniu. Aby ponownie się zalogować należy nacisnąć przycisk _Log in_. 
